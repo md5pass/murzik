@@ -84,10 +84,6 @@
                 <span class="material-symbols-outlined text-[18px]">table_chart</span>
                 Прайс-лист на мешки 15–35 кг
               </a>
-              <a href="#tonnage-calc" class="px-6 py-3.5 rounded-full bg-pure-white/10 hover:bg-pure-white/20 text-pure-white font-semibold text-[14px] flex items-center gap-2">
-                <span class="material-symbols-outlined text-[18px]">calculate</span>
-                Калькулятор тоннажа и паллет
-              </a>
             </div>
           </div>
 
@@ -218,114 +214,6 @@
       </div>
     </section>
 
-    <!-- SECTION 4: INTERACTIVE TONNAGE & PALLET CALCULATOR -->
-    <section id="tonnage-calc" class="py-14 max-w-[1320px] mx-auto px-4 md:px-6 lg:px-8 w-full">
-      <div class="bg-pure-white rounded-3xl p-6 md:p-10 shadow-[0_8px_30px_rgba(0,103,92,0.06)] border border-mint-subtle/80 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-        <!-- Left: Options & Tonnage Slider -->
-        <div class="lg:col-span-7 flex flex-col gap-6">
-          <div>
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-mint-subtle text-primary text-[12px] font-bold">
-              <span class="material-symbols-outlined text-[16px]">calculate</span>
-              Калькулятор отдела оптового сбыта
-            </div>
-            <h2 class="text-[26px] sm:text-[32px] font-extrabold text-on-surface mt-2.5 tracking-tight">Расчёт партии в мешках и паллетах</h2>
-            <p class="text-[14px] text-on-surface-variant mt-1 leading-relaxed">Выберите позицию из оптового прайса и укажите требуемый объём в килограммах для автоматического расчёта логистики.</p>
-          </div>
-
-          <!-- Step 1 -->
-          <div>
-            <label for="ind-select-product" class="text-[13px] font-bold text-on-surface flex items-center gap-1.5 mb-2">
-              <span class="w-5 h-5 rounded-full bg-primary text-pure-white text-[11px] flex items-center justify-center font-bold">1</span>
-              Выберите промышленный сорбент или пеллеты:
-            </label>
-            <div class="relative">
-              <select id="ind-select-product" class="w-full bg-surface-container-low/50 hover:bg-surface-container-low text-on-surface font-bold text-[14px] rounded-2xl px-4 py-3.5 pr-10 outline-none border border-outline-variant/35 focus:border-primary focus:ring-2 focus:ring-primary/20 appearance-none transition-all cursor-pointer shadow-sm"></select>
-              <span class="material-symbols-outlined absolute right-3.5 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[22px]">expand_more</span>
-            </div>
-          </div>
-
-          <!-- Step 2 -->
-          <div>
-            <div class="flex justify-between items-center mb-2.5">
-              <label for="ind-weight-slider" class="text-[13px] font-bold text-on-surface flex items-center gap-1.5">
-                <span class="w-5 h-5 rounded-full bg-primary text-pure-white text-[11px] flex items-center justify-center font-bold">2</span>
-                Требуемый объём партии (кг):
-              </label>
-              <div class="flex items-center gap-1.5 px-3 py-1 rounded-xl bg-mint-surface border border-primary/20 shadow-xs">
-                <span class="text-[11px] font-bold text-outline uppercase tracking-wider">Объём:</span>
-                <span id="ind-weight-label" class="text-[19px] font-black text-primary">500 кг</span>
-              </div>
-            </div>
-
-            <!-- Visible Slider Track with Progress -->
-            <div class="py-2">
-              <input id="ind-weight-slider" type="range" min="25" max="10000" step="25" value="500" class="w-full h-2.5 rounded-full outline-none transition-all cursor-pointer"/>
-            </div>
-
-            <!-- Clickable Preset Chips -->
-            <div class="flex flex-wrap items-center justify-between gap-1.5 mt-2">
-              <button type="button" onclick="setSliderWeight(25)" class="px-2.5 py-1 rounded-lg bg-surface-container-low hover:bg-mint-surface hover:text-primary text-[12px] font-semibold text-on-surface-variant transition-colors border border-transparent hover:border-primary/20 cursor-pointer">
-                1 мешок (25 кг)
-              </button>
-              <button type="button" onclick="setSliderWeight(800)" class="px-2.5 py-1 rounded-lg bg-surface-container-low hover:bg-mint-surface hover:text-primary text-[12px] font-semibold text-on-surface-variant transition-colors border border-transparent hover:border-primary/20 cursor-pointer">
-                1 паллета (~800 кг)
-              </button>
-              <button type="button" onclick="setSliderWeight(5000)" class="px-2.5 py-1 rounded-lg bg-surface-container-low hover:bg-mint-surface hover:text-primary text-[12px] font-semibold text-on-surface-variant transition-colors border border-transparent hover:border-primary/20 cursor-pointer">
-                5 тонн
-              </button>
-              <button type="button" onclick="setSliderWeight(10000)" class="px-2.5 py-1 rounded-lg bg-surface-container-low hover:bg-mint-surface hover:text-primary text-[12px] font-semibold text-on-surface-variant transition-colors border border-transparent hover:border-primary/20 cursor-pointer">
-                10 тонн
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Right: Summary Box -->
-        <div class="lg:col-span-5 bg-gradient-to-br from-[#0c2e28] via-[#092420] to-[#061c19] text-pure-white rounded-3xl p-6 sm:p-7 shadow-[0_12px_36px_rgba(0,60,50,0.3)] border border-primary/25 flex flex-col justify-between gap-5 relative overflow-hidden">
-          <div class="absolute -right-16 -top-16 w-48 h-48 bg-primary/20 rounded-full blur-3xl pointer-events-none"></div>
-
-          <div class="relative z-10">
-            <div class="flex items-center justify-between">
-              <span class="text-[11px] uppercase tracking-wider text-primary-fixed font-black flex items-center gap-1.5">
-                <span class="w-2 h-2 rounded-full bg-primary-fixed animate-pulse"></span>
-                Сводка расчёта партии
-              </span>
-              <span class="text-[11px] text-pure-white/60 font-medium">Оптовый склад</span>
-            </div>
-
-            <h3 id="ind-res-title" class="text-[18px] sm:text-[19px] font-extrabold mt-2.5 text-pure-white leading-snug">Силикагель крупнопористый</h3>
-
-            <!-- Stats Row: 7 cols for bags, 5 cols for pallets so "Количество мешков" strictly stays in one line! -->
-            <div class="grid grid-cols-1 sm:grid-cols-12 gap-3 my-4">
-              <div class="sm:col-span-7 bg-pure-white/10 rounded-2xl p-3.5 border border-pure-white/10 flex flex-col justify-between">
-                <div class="text-[11px] font-semibold text-pure-white/70 uppercase tracking-wide">Количество мешков</div>
-                <div class="flex items-baseline gap-1 mt-1 whitespace-nowrap overflow-hidden">
-                  <span id="ind-res-bags-count" class="text-[21px] font-black text-primary-fixed tracking-tight">20 меш.</span>
-                  <span id="ind-res-bags-unit" class="text-[12px] font-semibold text-pure-white/75 whitespace-nowrap">(по 25 кг)</span>
-                </div>
-              </div>
-              <div class="sm:col-span-5 bg-pure-white/10 rounded-2xl p-3.5 border border-pure-white/10 flex flex-col justify-between">
-                <div class="text-[11px] font-semibold text-pure-white/70 uppercase tracking-wide">Европаллет (ориент.)</div>
-                <div class="mt-1 whitespace-nowrap">
-                  <span id="ind-res-pallets" class="text-[21px] font-black text-warm-amber tracking-tight">~ 1 палл.</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Price Row -->
-            <div class="flex items-baseline justify-between pt-3 pb-1 border-t border-pure-white/15">
-              <span class="text-[13px] font-medium text-pure-white/80">Расчётная стоимость:</span>
-              <span id="ind-res-total" class="text-[28px] sm:text-[30px] font-black text-pure-white tracking-tight">132 500 ₽</span>
-            </div>
-          </div>
-
-          <button id="ind-add-batch-btn" type="button" class="w-full py-4 rounded-2xl bg-gradient-to-r from-primary to-primary-container hover:from-primary-container hover:to-primary text-pure-white font-extrabold text-[14px] flex items-center justify-center gap-2 shadow-[0_6px_20px_rgba(0,103,92,0.4)] hover:shadow-[0_8px_25px_rgba(0,103,92,0.6)] hover:-translate-y-0.5 active:translate-y-0 transition-all cursor-pointer relative z-10">
-            <span class="material-symbols-outlined text-[20px]">shopping_cart_checkout</span>
-            <span>Добавить партию в корзину (без регистрации)</span>
-          </button>
-        </div>
-      </div>
-    </section>
   </main>
 
   <!-- Shared Animated Wave + Walking Cat Scene & Stitch Footer -->
@@ -338,8 +226,6 @@
       const bulk = (window.ECOSOFT_DATA && window.ECOSOFT_DATA.bulkProducts) || [];
       const tbody = document.getElementById('bulk-table-body');
       const cardsGrid = document.getElementById('bulk-cards-grid');
-      const selectEl = document.getElementById('ind-select-product');
-      const sliderEl = document.getElementById('ind-weight-slider');
 
       tbody.innerHTML = bulk.map(b => `
         <tr class="hover:bg-mint-surface/50 transition-colors">
@@ -391,47 +277,6 @@
         </div>
       `).join('');
 
-      // Калькулятор тоннажа
-      selectEl.innerHTML = bulk.map(b => `<option value="${b.id}">${b.num}. ${b.name} (${b.pricePerKg} ₽/кг • мешок ${b.bagWeightKg} кг)</option>`).join('');
-
-      window.setSliderWeight = function(kg) {
-        sliderEl.value = kg;
-        updateTonnageCalc();
-      };
-
-      function updateTonnageCalc() {
-        const selected = bulk.find(b => b.id === selectEl.value) || bulk[0];
-        const weight = parseInt(sliderEl.value, 10) || 500;
-        const bags = Math.max(1, Math.ceil(weight / selected.bagWeightKg));
-        const actualWeight = bags * selected.bagWeightKg;
-        const pallets = Math.max(1, Math.ceil(actualWeight / 800));
-        const total = bags * selected.pricePerBag;
-
-        // Динамический градиент активной дорожки ползунка (чтобы линия была четко видна)
-        const min = parseInt(sliderEl.min, 10) || 25;
-        const max = parseInt(sliderEl.max, 10) || 10000;
-        const pct = ((sliderEl.value - min) / (max - min)) * 100;
-        sliderEl.style.background = `linear-gradient(to right, #00675c 0%, #00675c ${pct}%, #c8e5e1 ${pct}%, #c8e5e1 100%)`;
-
-        document.getElementById('ind-weight-label').textContent = `${actualWeight} кг`;
-        document.getElementById('ind-res-title').textContent = selected.name;
-        
-        const bagsCountEl = document.getElementById('ind-res-bags-count');
-        const bagsUnitEl = document.getElementById('ind-res-bags-unit');
-        if (bagsCountEl) bagsCountEl.textContent = `${bags} меш.`;
-        if (bagsUnitEl) bagsUnitEl.textContent = `(по ${selected.bagWeightKg} кг)`;
-
-        document.getElementById('ind-res-pallets').textContent = `~ ${pallets} палл.`;
-        document.getElementById('ind-res-total').textContent = window.formatPrice(total);
-
-        document.getElementById('ind-add-batch-btn').onclick = () => {
-          window.EcoCart.add(selected.id, bags);
-        };
-      }
-
-      selectEl.addEventListener('change', updateTonnageCalc);
-      sliderEl.addEventListener('input', updateTonnageCalc);
-      updateTonnageCalc();
     });
   </script>
 </body>
