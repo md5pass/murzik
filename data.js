@@ -169,42 +169,6 @@ window.ECOSOFT_DATA = {
       }
     },
     {
-      id: 'naisy-mini-premium-2-8',
-      sku: 'ECO-NMP-028',
-      name: 'Найси MINI Премиум 2,8 л',
-      subtitle: 'Компактный супервпитывающий силикагель высшего сорта',
-      brand: 'Найси',
-      category: 'silica',
-      categoryLabel: 'Силикагелевый Премиум',
-      volumeL: 2.8,
-      weightKg: 1.2,
-      price: 225,
-      oldPrice: 270,
-      image: 'image/brand_card_naisy.jpg',
-      gallery: [
-        'image/brand_card_naisy.jpg',
-        'image/granules_naicy_silica.jpg',
-        'image/photo_5262538761558497805_y.jpg'
-      ],
-      badge: 'Новинка • 2,8 л',
-      badgeType: 'emerald',
-      rating: 4.9,
-      reviewsCount: 142,
-      inStock: true,
-      painPoints: ['dual-sorbent', 'odor-lock', 'allergy-free', 'long-coat'],
-      shortDesc: 'Компактный формат 2,8 л премиального силикагеля «Найси». Удобно брать в дорогу и для аккуратных лотков.',
-      fullDesc: 'Супервпитывающий наполнитель «Найси MINI Премиум» 2,8 л производится из селективных силикагелей высшего сорта. Компактный эргономичный формат удобен для переноски, идеален для небольших лотков, выставок и путешествий с питомцем.',
-      specs: {
-        'Состав': 'Два вида силикагеля высшего сорта (Premium Grade)',
-        'Влагообъём': '2,8 л',
-        'Вес нетто': '1,2 кг',
-        'Фасовка в упаковке': '6 шт/упак',
-        'Штрих-код': '461251150050',
-        'Упаковка': 'Глянцевый пакет 2,8 л с вырубной ручкой'
-      }
-    },
-
-    {
       id: 'naisy-premium-maxi-50',
       sku: 'ECO-NPM-500',
       name: 'Найси Премиум Макси 50 л',
