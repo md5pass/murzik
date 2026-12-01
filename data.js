@@ -251,8 +251,7 @@ window.ECOSOFT_DATA = {
       image: 'image/brand_card_ecosoft.jpg',
       gallery: [
         'image/brand_card_ecosoft.jpg',
-        'image/granules_ecosoft_elite.jpg',
-        'image/ecosoft_elite_pic.jpg'
+        'image/granules_ecosoft_elite.jpg'
       ],
       badge: 'Синие гранулы',
       badgeType: 'emerald',
