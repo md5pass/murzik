@@ -239,8 +239,8 @@ window.ECOSOFT_DATA = {
     {
       id: 'ecosoft-elita-4-5',
       sku: 'ECO-EL-045',
-      name: 'Экософт Элита 4,5 л',
-      subtitle: 'Премиальный силикагель высшего сорта с синими гранулами',
+      name: 'Экософт силикагель Премиум',
+      subtitle: 'Премиальный силикагель высшего сорта',
       brand: 'Экософт',
       category: 'silica',
       categoryLabel: 'Силикагелевый Премиум',
