@@ -1009,9 +1009,9 @@ window.ECOSOFT_DATA = {
       weightKg: 1.9,
       price: 82,
       oldPrice: 115,
-      image: 'image/photo_5474275409391197268_y.jpg',
+      image: 'image/murzik_lesnoi_4_new.jpg',
       gallery: [
-        'image/photo_5474275409391197268_y.jpg',
+        'image/murzik_lesnoi_4_new.jpg',
         'image/granules_wood_kotyat.jpg',
         'image/murzik_snezhok_lesnoy_pack.jpg'
       ],
