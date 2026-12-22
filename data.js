@@ -1524,8 +1524,8 @@ window.ECOSOFT_DATA = {
       pricePerBag: 3100,
       pricePerKg: 124.0,
       priceDisplay: '124,0 ₽ / кг (мешок 25,0 кг — 3 100 ₽)',
-      fraction: 'Крупная и средняя фракция (синие, розовые, мультицвет гранулы)',
-      standard: 'ТУ ООО «Экософт»',
+      fraction: 'Силикагель с синими гранулами',
+      standard: '',
       application: 'Готовая база для фасовки под собственной торговой маркой (СТМ / Private Label), оптовые поставки для зоомагазинов и питомников.',
       image: 'image/ekosoft_elit.jpg'
     },
