@@ -186,10 +186,11 @@
             <div class="flex items-center gap-2.5">
               <span class="text-[12px] text-outline font-semibold">Сортировка:</span>
               <select id="catalog-sort" class="bg-surface-container-low text-on-surface text-[13px] font-bold rounded-xl px-3.5 py-2 border border-outline-variant/30 outline-none focus:border-primary cursor-pointer">
-                <option value="popular">По популярности</option>
+                <option value="popular">По прайсу (по возрастанию объёма)</option>
                 <option value="price-asc">Сначала доступные (₽ за пакет)</option>
                 <option value="price-desc">Сначала премиум / Крупная тара</option>
-                <option value="vol-desc">По объёму (от 60 л к 4 л)</option>
+                <option value="vol-asc">По объёму (от 3 л к 60 л)</option>
+                <option value="vol-desc">По объёму (от 60 л к 3 л)</option>
               </select>
             </div>
           </div>
@@ -306,6 +307,58 @@
         searchInput.value = params.get('q');
       }
 
+      // Порядок позиций в официальном прайс-листе (п. 1–41)
+      const PRICE_LIST_RANK = {
+        'murzik-lesnoi-4': 1,
+        'murzik-silikagel-4-5': 2,
+        'murzik-snezhok-universal-4': 3,
+        'murzik-ceolait-4-5': 4,
+        'murzik-ekstra-4': 5,
+        'murzik-silikagelevyi-10': 6,
+        'naisy-premium-4-5': 7,
+        'naisy-super-4-5': 8,
+        'naisy-premium-maxi-50': 10,
+        'naisy-white-45': 11,
+        'naisy-white-9': 12,
+        'snezhok-lesnoi-4': 13,
+        'snezhok-silikagel-4-5': 14,
+        'snezhok-ceolait-4-5': 15,
+        'snezhok-silikagel-white-9': 16,
+        'snezhok-ekstra-4': 17,
+        'snezhok-silikagelevyi-10': 18,
+        'ecosoft-komfort-5': 19,
+        'ecosoft-super-komok-4-9': 20,
+        'ecosoft-len-8': 21,
+        'ecosoft-dlya-kotyat-4': 22,
+        'ecosoft-elita-4-5': 23,
+        'ecosoft-expert-4': 24,
+        'ecosoft-lesnoi-20': 25,
+        'ecosoft-dream-white-3-5': 26,
+        'ecosoft-komok-20': 27,
+        'ecosoft-komkuyushiysya-20': 28,
+        'ecosoft-premium-20': 29,
+        'ecosoft-silikagel-20': 30,
+        'ecosoft-komfort-20': 31,
+        'ecosoft-diatomit-40': 32,
+        'naisy-white-20': 33,
+        'ecosoft-lesnoi-30': 34,
+        'ecosoft-premialnyi-10': 35,
+        'naisy-rodents-3': 36,
+        'ecosoft-multicvet-10': 37,
+        'ecosoft-koshkin-pesok-12': 38,
+        'naisy-seno-lugovoe-400': 39,
+        'naisy-seno-premium-800': 40,
+        'naisy-opilki-15': 41,
+        'naisy-premium-60': 42
+      };
+
+      function sortByVolumeAndPriceList(a, b) {
+        const va = a.volumeL > 0 ? a.volumeL : 9999 + (a.weightKg || 0);
+        const vb = b.volumeL > 0 ? b.volumeL : 9999 + (b.weightKg || 0);
+        if (va !== vb) return va - vb;
+        return (PRICE_LIST_RANK[a.id] || 999) - (PRICE_LIST_RANK[b.id] || 999);
+      }
+
       function applyFilters() {
         const q = (searchInput ? searchInput.value : (params.get('q') || '')).trim().toLowerCase();
         const checkedProps = Array.from(document.querySelectorAll('.prop-checkbox:checked')).map(cb => cb.value);
@@ -336,6 +389,8 @@
         if (sortBy === 'price-asc') filtered.sort((a, b) => a.price - b.price);
         else if (sortBy === 'price-desc') filtered.sort((a, b) => b.price - a.price);
         else if (sortBy === 'vol-desc') filtered.sort((a, b) => b.volumeL - a.volumeL);
+        else if (sortBy === 'vol-asc') filtered.sort(sortByVolumeAndPriceList);
+        else if (activeBrand !== 'all') filtered.sort(sortByVolumeAndPriceList);
 
         countEl.textContent = filtered.length;
 
