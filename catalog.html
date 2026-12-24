@@ -352,7 +352,20 @@
         'naisy-premium-60': 42
       };
 
+      const RODENT_GROUP_IDS = new Set([
+        'naisy-rodents-3',
+        'naisy-seno-lugovoe-400',
+        'naisy-seno-premium-800',
+        'naisy-opilki-15'
+      ]);
+
       function sortByVolumeAndPriceList(a, b) {
+        const aRodent = RODENT_GROUP_IDS.has(a.id) ? 1 : 0;
+        const bRodent = RODENT_GROUP_IDS.has(b.id) ? 1 : 0;
+        if (aRodent !== bRodent) return aRodent - bRodent;
+        if (aRodent && bRodent) {
+          return (PRICE_LIST_RANK[a.id] || 999) - (PRICE_LIST_RANK[b.id] || 999);
+        }
         const va = a.volumeL > 0 ? a.volumeL : 9999 + (a.weightKg || 0);
         const vb = b.volumeL > 0 ? b.volumeL : 9999 + (b.weightKg || 0);
         if (va !== vb) return va - vb;
