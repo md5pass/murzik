@@ -659,9 +659,9 @@ window.ECOSOFT_DATA = {
       weightKg: 19.5,
       price: 1800,
       oldPrice: 2190,
-      image: 'image/photo_5254000053041438400_y.jpg',
+      image: 'image/silikagel_white_naicy.jpg',
       gallery: [
-        'image/photo_5254000053041438400_y.jpg',
+        'image/silikagel_white_naicy.jpg',
         'image/granules_silica_white.jpg',
         'image/granules_silica_white_naicy_macro.jpg'
       ],
