@@ -1408,11 +1408,8 @@ window.ECOSOFT_DATA = {
       weightKg: 1.5,
       price: 72,
       oldPrice: 95,
-      image: 'image/granules_wood_lesnoy.jpg',
-      gallery: [
-        'image/granules_wood_lesnoy.jpg',
-        'image/granules_naicy_rodents.png'
-      ],
+      image: '',
+      gallery: [],
       badge: 'Опилки 15 л',
       badgeType: 'emerald',
       rating: 4.8,
