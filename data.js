@@ -75,9 +75,9 @@ window.ECOSOFT_DATA = {
       weightKg: 2.2,
       price: 260,
       oldPrice: 310,
-      image: 'image/brand_card_snezhok.jpg',
+      image: 'image/snezhok_silikagel_4_new.jpg',
       gallery: [
-        'image/brand_card_snezhok.jpg',
+        'image/snezhok_silikagel_4_new.jpg',
         'image/granules_naicy_silica.jpg',
         'image/murzik_snezhok_silica_pack.jpg'
       ],
