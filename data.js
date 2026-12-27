@@ -1146,8 +1146,9 @@ window.ECOSOFT_DATA = {
       weightKg: 3.5,
       price: 100,
       oldPrice: 130,
-      image: 'image/granules_ecosoft_len.png',
+      image: 'image/ecosoft_len_new.jpg',
       gallery: [
+        'image/ecosoft_len_new.jpg',
         'image/granules_ecosoft_len.png',
         'image/photo_5474275409391197217_y.jpg'
       ],
