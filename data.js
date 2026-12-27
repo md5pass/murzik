@@ -1247,8 +1247,9 @@ window.ECOSOFT_DATA = {
       weightKg: 2.0,
       price: 100,
       oldPrice: 130,
-      image: 'image/granules_ecosoft_expert.jpg',
+      image: 'image/ecosoft_expert_4_new.jpg',
       gallery: [
+        'image/ecosoft_expert_4_new.jpg',
         'image/granules_ecosoft_expert.jpg',
         'image/granules_diatomite.jpg'
       ],
