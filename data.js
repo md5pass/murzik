@@ -868,9 +868,9 @@ window.ECOSOFT_DATA = {
       weightKg: 2.0,
       price: 115,
       oldPrice: 155,
-      image: 'image/photo_5474275409391197246_y.jpg',
+      image: 'image/ecosoft_super_komok_4_5_new.jpg',
       gallery: [
-        'image/photo_5474275409391197246_y.jpg',
+        'image/ecosoft_super_komok_4_5_new.jpg',
         'image/granules_ecosoft_super_komok.jpg',
         'image/granules_superkomok_cats.jpg'
       ],
