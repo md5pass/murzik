@@ -695,8 +695,9 @@ window.ECOSOFT_DATA = {
       weightKg: 1.6,
       price: 180,
       oldPrice: 225,
-      image: 'image/granules_silica_sand_dream_white.jpg',
+      image: 'image/ecosoft_dream_white_3_5_new.jpg',
       gallery: [
+        'image/ecosoft_dream_white_3_5_new.jpg',
         'image/granules_silica_sand_dream_white.jpg',
         'image/granules_silica_white.jpg'
       ],
