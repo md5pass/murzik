@@ -248,9 +248,9 @@ window.ECOSOFT_DATA = {
       weightKg: 1.9,
       price: 295,
       oldPrice: 350,
-      image: 'image/brand_card_ecosoft.jpg',
+      image: 'image/ecosoft_elita_4_5_new.jpg',
       gallery: [
-        'image/brand_card_ecosoft.jpg',
+        'image/ecosoft_elita_4_5_new.jpg',
         'image/granules_ecosoft_elite.jpg'
       ],
       badge: 'Синие гранулы',
