@@ -650,7 +650,7 @@ window.ECOSOFT_DATA = {
     {
       id: 'naisy-white-45',
       sku: 'ECO-NW-450',
-      name: 'Найси White 45 л (50/60 л)',
+      name: 'Найси White 45 л',
       subtitle: 'Профессиональный мешок белого влагоёмкого силикагеля для питомников',
       brand: 'Найси',
       category: 'zeolite',
