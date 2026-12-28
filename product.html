@@ -108,7 +108,7 @@
         <div class="flex flex-wrap items-center justify-between gap-2">
           <div class="flex items-center gap-2">
             <span id="pd-brand-chip" class="px-3 py-1 rounded-full bg-surface-container text-primary text-[12px] font-bold">Бренд: Найси (Производитель «Экософт»)</span>
-            <span id="pd-sku" class="text-[12px] text-outline">Арт: ECO-NP-045</span>
+            
           </div>
           <div class="flex items-center gap-1.5">
             <div class="flex items-center text-warm-amber">
@@ -425,7 +425,7 @@
         }
         document.getElementById('pd-subtitle-pill').textContent = p.subtitle || p.shortDesc;
         document.getElementById('pd-brand-chip').textContent = `Бренд: ${p.brand} (Производитель «Экософт»)`;
-        document.getElementById('pd-sku').textContent = `Арт: ${p.sku}`;
+        
         document.getElementById('pd-rating').textContent = p.rating || '4.9';
         document.getElementById('pd-reviews-count').textContent = `(${p.reviewsCount || 180} отзывов)`;
         document.getElementById('pd-title').textContent = p.name;

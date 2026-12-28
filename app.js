@@ -658,7 +658,7 @@
               <span class="font-bold text-on-surface">${p.rating || '4.9'}</span>
               <span class="text-outline text-[11px]">(${p.reviewsCount || 120})</span>
             </div>
-            <span class="text-[11px] font-semibold text-outline">Арт: ${p.sku}</span>
+            
           </div>
 
           <!-- Title & Description with normalized heights for card grid alignment -->
