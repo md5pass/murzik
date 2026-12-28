@@ -281,9 +281,9 @@ window.ECOSOFT_DATA = {
       weightKg: 3.8,
       price: 580,
       oldPrice: 690,
-      image: 'image/photo_5474275409391197261_y.jpg',
+      image: 'image/ecosoft_multicvet_10_new.jpg',
       gallery: [
-        'image/photo_5474275409391197261_y.jpg',
+        'image/ecosoft_multicvet_10_new.jpg',
         'image/granules_ecosoft_elite.jpg',
         'image/granules_naicy_silica.jpg'
       ],
