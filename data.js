@@ -1274,7 +1274,7 @@ window.ECOSOFT_DATA = {
     {
       id: 'ecosoft-diatomit-40',
       sku: 'ECO-EDM-400',
-      name: 'Экософт Диатомит 20 кг (40 л)',
+      name: 'Экософт Диатомит 20 кг',
       subtitle: 'Крупный профессиональный мешок впитывающего минерального наполнителя',
       brand: 'Экософт',
       category: 'zeolite',
